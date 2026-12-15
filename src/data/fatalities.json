@@ -32,8 +32,8 @@
       },
       {
         "year": 2026,
-        "deaths": 209,
-        "note": "Projected from 209 YTD"
+        "deaths": 210,
+        "note": "Projected from 210 YTD"
       }
     ],
     "fatalitySource": "NYC Open Data — NYPD Motor Vehicle Collisions",
@@ -92,9 +92,9 @@
       },
       {
         "year": 2026,
-        "pedestrian": 8203,
-        "cyclist": 4464,
-        "motorist": 29671,
+        "pedestrian": 8651,
+        "cyclist": 4652,
+        "motorist": 30969,
         "note": "Projected from YTD"
       }
     ]
@@ -232,7 +232,7 @@
       "date": "Dec 2026",
       "event": "Still blocked — the most restrictive major US city",
       "detail": "No legislation, no commercial permit, no driverless operations allowed",
-      "cumulativeDeaths": 313
+      "cumulativeDeaths": 314
     }
   ],
   "sources": [
